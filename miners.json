@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-07T08:11:30Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 20,
+  "count": 21,
   "miners": [
     {
       "name": "m01",
@@ -242,6 +242,18 @@
       "minEscrowFlop": 3.2,
       "recommendedEscrowFlop": 4.2,
       "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "nordgpu-m03",
+      "operator": "nordgpu",
+      "miner": "5CAUnvLJiGYXFCMeX2KiZJ3ErcR6RaMxZtS9WsrsJY8kXU7e",
+      "endpoint": "https://m03.nordgpu.trade",
+      "model": "qwen/qwen3-4b",
+      "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
+      "minEscrowFlop": 4.39,
+      "recommendedEscrowFlop": 4.89,
+      "maxTurns": 16,
       "maxDurationSeconds": 1200
     }
   ]
