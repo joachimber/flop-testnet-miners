@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-09T01:18:08Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 28,
+  "count": 29,
   "miners": [
     {
       "name": "m01",
@@ -275,8 +275,8 @@
       "endpoint": "https://01.nordgpu.trade",
       "model": "qwen/qwen3-4b",
       "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
-      "minEscrowFlop": 4.39,
-      "recommendedEscrowFlop": 4.89,
+      "minEscrowFlop": 0.95,
+      "recommendedEscrowFlop": 1.45,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
@@ -335,8 +335,20 @@
       "endpoint": "https://02.nordgpu.trade",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 4.39,
-      "recommendedEscrowFlop": 4.89,
+      "minEscrowFlop": 0.89,
+      "recommendedEscrowFlop": 1.39,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "nordgpu-03",
+      "operator": "nordgpu",
+      "miner": "5DoFiXLcPeunXF7Ku7SkwQmsPSAj2K8ND4QFcYZvivkJRHXi",
+      "endpoint": "https://03.nordgpu.trade",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.89,
+      "recommendedEscrowFlop": 1.39,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     }
