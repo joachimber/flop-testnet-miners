@@ -773,6 +773,18 @@
       "maxDurationSeconds": 1800
     },
     {
+      "name": "cbnyforger-l40s",
+      "operator": "cbnyforger",
+      "miner": "5HdZMcYNjHkwkLCc38yBA9DvjbMALgFF5q3hFXy9dZ33FDCF",
+      "endpoint": "https://miner2.flopminer.xyz",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 2.0,
+      "recommendedEscrowFlop": 2.0,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
       "name": "degenerd-m6",
       "operator": "Degenerd",
       "miner": "5GeJutPfvfBhuw5mk8bRMmpKU4LQuxMFpWjSmqBsr1nqXDw2",
