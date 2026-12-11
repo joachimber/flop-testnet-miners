@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-11T05:12:49Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 76,
+  "count": 77,
   "miners": [
     {
       "name": "m01",
@@ -913,6 +913,18 @@
       "modelHash": "0x68ea6d37ba07a5725bd9ec63053ea7b3cca2a224282b816b66fd43e73696bd8e",
       "minEscrowFlop": 0.5,
       "recommendedEscrowFlop": 1.0,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "babcoq-p4-6000ada",
+      "operator": "villenavesebastien-sys",
+      "miner": "5EuxE98RzaKLFs866qui5McZG4yuGQ1kArJZdzDiaCASoitq",
+      "endpoint": "https://p4.84-32-55-119.sslip.io",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 4.0,
+      "recommendedEscrowFlop": 4.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     }
