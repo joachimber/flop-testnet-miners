@@ -767,10 +767,10 @@
       "endpoint": "https://miner.flopminer.xyz",
       "model": "qwen/qwen3-8b",
       "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
-      "minEscrowFlop": 0.1,
-      "recommendedEscrowFlop": 1.0,
+      "minEscrowFlop": 4.9,
+      "recommendedEscrowFlop": 9.0,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200
+      "maxDurationSeconds": 1800
     },
     {
       "name": "degenerd-m6",
