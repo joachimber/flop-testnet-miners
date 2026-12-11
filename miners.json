@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-11T05:12:49Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 76,
+  "count": 77,
   "miners": [
     {
       "name": "m01",
@@ -915,6 +915,18 @@
       "recommendedEscrowFlop": 1.0,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
+    },
+    {
+      "name": "thefmdev-gpu9",
+      "operator": "thefmdev",
+      "miner": "5C5CwbdAtBabkDYg84WG3dCJ9p1DixtMLnGu9ndi33Tm4pjq",
+      "endpoint": "https://flop-mining-9.thefmdev.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1.0,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 3600
     }
   ]
 }
