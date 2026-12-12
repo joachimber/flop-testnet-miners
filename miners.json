@@ -998,7 +998,7 @@
       "minEscrowFlop": 0.5,
       "recommendedEscrowFlop": 1.0,
       "maxTurns": 1024,
-      "maxDurationSeconds": 3600
+      "maxDurationSeconds": 1200
     },
     {
       "name": "div-03",
