@@ -1064,6 +1064,18 @@
       "maxDurationSeconds": 1200
     },
     {
+      "name": "thefmdev-gpu14",
+      "operator": "thefmdev",
+      "miner": "5CFPM7mHQnEhsqDmo1td86xfYQrXmgwv6wJWwPgEHhKN78Gp",
+      "endpoint": "https://flop-mining-14.thefmdev.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
       "name": "div-03",
       "operator": "WonDwo",
       "miner": "5EHjAPuByAhF3aFybRAhUa6KmUjDKc6RiUjfxGVwkySYV3xx",
