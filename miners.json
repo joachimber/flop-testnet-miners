@@ -992,6 +992,18 @@
       "maxDurationSeconds": 1200
     },
     {
+      "name": "mowan233-m6",
+      "operator": "mowan233",
+      "miner": "5HL3UvNEwysdAdK8EC6Ttd4ixVB7YkQ9LwWZW6MfMa3Z6p7F",
+      "endpoint": "https://m6.35-210-128-109.sslip.io",
+      "model": "qwen/qwen3-4b",
+      "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 2.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
       "name": "thefmdev-gpu9",
       "operator": "thefmdev",
       "miner": "5C5CwbdAtBabkDYg84WG3dCJ9p1DixtMLnGu9ndi33Tm4pjq",
