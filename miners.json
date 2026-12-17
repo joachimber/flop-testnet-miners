@@ -4062,6 +4062,66 @@
       "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
+    },
+    {
+      "name": "miner-5f1whf",
+      "operator": "northline",
+      "miner": "5F1Whfwi3pPgGjayDzsFrgoJgy2vLi2xokJu6LcbmUWM77s1",
+      "endpoint": "https://miner.mcthemax.win",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 3600
+    },
+    {
+      "name": "miner-5ewrih",
+      "operator": "northline",
+      "miner": "5EWRihiUwPFYJ4eaUsFXftnX5U5dsYqSgqiXtx1kjAckjaoR",
+      "endpoint": "https://miner.randmark.win",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 3600
+    },
+    {
+      "name": "miner-5e6skj",
+      "operator": "northline",
+      "miner": "5E6skJ9iZF8kEy6M6c2feijXPZCTogX3CJNGwkA8RhcgbtiY",
+      "endpoint": "https://miner.rudnfskrl.win",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 3600
+    },
+    {
+      "name": "miner-5ekc5b",
+      "operator": "northline",
+      "miner": "5EkC5bQ2LaJ7E9zFUWQrxXTFePMtNBAXMYu9SY9Hbh68dwxH",
+      "endpoint": "https://miner5.supadope.app",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 3600
+    },
+    {
+      "name": "miner-5f9tfx",
+      "operator": "northline",
+      "miner": "5F9TFX2HeVSJYpywsEmJjH8WQFMdqnPtVaFxn16a4QASrawr",
+      "endpoint": "https://miner6.supadope.app",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 3600
     }
   ],
   "updated": "2026-12-17T14:54:26.322Z",
