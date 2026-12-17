@@ -4125,6 +4125,7 @@
     }
 
 "updated": "2026-12-17T14:54:26.322Z",
-  "self_serve_status_checker": "https://flopmesh.com/check",
+  ],
+    "self_serve_status_checker": "https://flopmesh.com/check",
   "self_serve_status_api": "https://flopmesh.com/api/miner-status?q=<miner_ss58_or_operator>"
 }
