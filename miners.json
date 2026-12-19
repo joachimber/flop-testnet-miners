@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-14T09:53:47Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 339,
+  "count": 341,
   "miners": [
     {
       "name": "m01",
@@ -267,6 +267,30 @@
       "recommendedEscrowFlop": 1.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
+    },
+    {
+      "name": "aka-4090",
+      "operator": "1344239492",
+      "miner": "5EAHEFBJnEeHgAePAiDFyFveZjR2VKqy9ThHsJrpSmmeUZRx",
+      "endpoint": "https://aka.a9.xyz",
+      "model": "qwen/qwen3-4b",
+      "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 0.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "aka-pro6000-96g",
+      "operator": "1344239492",
+      "miner": "5F9ZFX788enKCwegRn44Er67RGhqB1fR65xnPjutb7XoJXmk",
+      "endpoint": "https://flop96.akakay.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 1.25,
+      "recommendedEscrowFlop": 1.25,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 3600
     },
     {
       "name": "nordgpu-01",
