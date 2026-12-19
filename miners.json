@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-14T09:53:47Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 339,
+  "count": 340,
   "miners": [
     {
       "name": "m01",
@@ -3584,14 +3584,26 @@
       "maxDurationSeconds": 1200
     },
     {
+      "name": "nodekeel-01",
+      "operator": "nodekeel",
+      "miner": "5G6H2SLVMnggA7FvupFY7wxQUJKkiwqWRnEoJY3pxLKdTZe1",
+      "endpoint": "https://miner-01.keelrack.click",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 1.0,
+      "recommendedEscrowFlop": 1.0,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
       "name": "nodekeel-02",
       "operator": "nodekeel",
       "miner": "5CUYP7tMugoeRhmusaK62ZdAmRa6PEMVn6FExxRbSMXRSxgS",
       "endpoint": "https://miner-02.keelrack.click",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 8,
-      "recommendedEscrowFlop": 8,
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 0.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
