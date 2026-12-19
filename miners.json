@@ -3536,6 +3536,18 @@
       "maxDurationSeconds": 3600
     },
     {
+      "name": "blindsquirrel-5",
+      "operator": "blindsquirrelai",
+      "miner": "5CFJVeMi3nH3XReFLogcnPSTSR8ZPUg4sb8XQSHiZjX658w3",
+      "endpoint": "https://miner5.blindsquirrel.ai",
+      "model": "qwen/qwen3-8b",
+      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
+      "minEscrowFlop": 5,
+      "recommendedEscrowFlop": 5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
       "name": "hollandpark-01",
       "operator": "hollandpark",
       "miner": "5F6TpnMnU9tDNUj9pkhhrTpHi4SCsn77d7xra8nRs5QQszA4",
