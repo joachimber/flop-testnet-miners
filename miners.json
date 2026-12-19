@@ -3440,6 +3440,18 @@
       "maxDurationSeconds": 1200
     },
     {
+      "name": "thefmdev-gpu42",
+      "operator": "thefmdev",
+      "miner": "5EyShXS8kbetd5uYFHBnJXHdNo2RxE4Ndn6p3opxt7i2pNsw",
+      "endpoint": "https://flop-mining-42.thefmdev.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
       "name": "PL RTX 3090 (m1b)",
       "operator": "mowan233",
       "miner": "5CojWpXzmSWAJUDZbUxy7u3eiBV7PgBoMUKvLNSW7AoAFCCW",
