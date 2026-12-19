@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-14T09:53:47Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 339,
+  "count": 341,
   "miners": [
     {
       "name": "m01",
@@ -4062,9 +4062,33 @@
       "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
+    },
+    {
+      "name": "zozozo520-m2",
+      "operator": "zozozo520",
+      "miner": "5Cw6vhvN7vEjovZj3v6gAuBdkpLNJXpQ9Sz327644jVZVfAj",
+      "endpoint": "https://m2.acksnalck.xyz.ci",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.85,
+      "recommendedEscrowFlop": 5.2,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 3600
+    },
+    {
+      "name": "zozozo520-m3",
+      "operator": "zozozo520",
+      "miner": "5DCJHf99Cr9RkdtyBetAmo4jCbyfiCv1keHvVDcadvy3Fc2x",
+      "endpoint": "https://m3.acksnalck.xyz.ci",
+      "model": "qwen/qwen3-8b",
+      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
+      "minEscrowFlop": 0.68,
+      "recommendedEscrowFlop": 5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 3600
     }
   ],
-  "updated": "2026-12-17T14:54:26.322Z",
+  "updated": "2026-12-19T19:04:44.509Z",
   "self_serve_status_checker": "https://flopmesh.com/check",
   "self_serve_status_api": "https://flopmesh.com/api/miner-status?q=<miner_ss58_or_operator>"
 }
