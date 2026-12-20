@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-14T09:53:47Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 339,
+  "count": 341,
   "miners": [
     {
       "name": "m01",
@@ -251,8 +251,8 @@
       "endpoint": "https://p1.babcoq-nodes.net",
       "model": "qwen/qwen3-8b",
       "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
-      "minEscrowFlop": 0.94,
-      "recommendedEscrowFlop": 4.5,
+      "minEscrowFlop": 0.79,
+      "recommendedEscrowFlop": 1.49,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
@@ -359,8 +359,8 @@
       "endpoint": "https://p2.babcoq-nodes.net",
       "model": "qwen/qwen3-8b",
       "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
-      "minEscrowFlop": 0.78,
-      "recommendedEscrowFlop": 4.5,
+      "minEscrowFlop": 0.99,
+      "recommendedEscrowFlop": 5.0,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
@@ -371,8 +371,8 @@
       "endpoint": "https://p3.babcoq-nodes.net",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 0.94,
-      "recommendedEscrowFlop": 4.5,
+      "minEscrowFlop": 0.99,
+      "recommendedEscrowFlop": 9.9,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
@@ -926,8 +926,8 @@
       "endpoint": "https://p4.84-32-55-119.sslip.io",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 0.98,
-      "recommendedEscrowFlop": 4.5,
+      "minEscrowFlop": 0.99,
+      "recommendedEscrowFlop": 9.9,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
@@ -3098,8 +3098,8 @@
       "endpoint": "https://p6.88-216-68-121.sslip.io",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 0.68,
-      "recommendedEscrowFlop": 4.5,
+      "minEscrowFlop": 1.25,
+      "recommendedEscrowFlop": 9.9,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
@@ -3110,8 +3110,8 @@
       "endpoint": "https://p8.88-216-68-121.sslip.io",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 0.48,
-      "recommendedEscrowFlop": 4.5,
+      "minEscrowFlop": 0.99,
+      "recommendedEscrowFlop": 9.9,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
@@ -3122,8 +3122,8 @@
       "endpoint": "https://p9.88-216-68-121.sslip.io",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 0.84,
-      "recommendedEscrowFlop": 4.5,
+      "minEscrowFlop": 0.99,
+      "recommendedEscrowFlop": 9.9,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
@@ -4060,6 +4060,30 @@
       "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
       "minEscrowFlop": 1,
       "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "babcoq-p10-blackwell",
+      "operator": "villenavesebastien-sys",
+      "miner": "5ER6PiHXMnFSc2STVmmCkkpX2dkqyrTzr72UUDEM1HxEJFSd",
+      "endpoint": "https://p10.babcoq-nodes.net",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 1.25,
+      "recommendedEscrowFlop": 9.9,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "babcoq-p11-blackwell",
+      "operator": "villenavesebastien-sys",
+      "miner": "5FEbtxw2wZyN1YrFcXsRPDUqo8PEybgy16pwC4utu6zgYB3U",
+      "endpoint": "https://p11.84-32-55-119.sslip.io",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 1.25,
+      "recommendedEscrowFlop": 9.9,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     }
