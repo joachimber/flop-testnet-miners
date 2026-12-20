@@ -254,7 +254,7 @@
       "minEscrowFlop": 0.99,
       "recommendedEscrowFlop": 5,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200
+      "maxDurationSeconds": 2400
     },
     {
       "name": "chaindeai-m1",
@@ -362,7 +362,7 @@
       "minEscrowFlop": 1.49,
       "recommendedEscrowFlop": 9.9,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200
+      "maxDurationSeconds": 2400
     },
     {
       "name": "babcoq-l40s-p3",
@@ -374,7 +374,7 @@
       "minEscrowFlop": 1.25,
       "recommendedEscrowFlop": 9.9,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200
+      "maxDurationSeconds": 2400
     },
     {
       "name": "antfunlife-5090",
@@ -929,7 +929,7 @@
       "minEscrowFlop": 0.99,
       "recommendedEscrowFlop": 9.9,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200
+      "maxDurationSeconds": 2400
     },
     {
       "name": "benjavayang-l4-2",
@@ -3101,7 +3101,7 @@
       "minEscrowFlop": 1.25,
       "recommendedEscrowFlop": 9.9,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200
+      "maxDurationSeconds": 2400
     },
     {
       "name": "babcoq-p8-6000ada",
@@ -3113,7 +3113,7 @@
       "minEscrowFlop": 1.25,
       "recommendedEscrowFlop": 9.9,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200
+      "maxDurationSeconds": 2400
     },
     {
       "name": "babcoq-p9-6000ada",
@@ -3125,7 +3125,7 @@
       "minEscrowFlop": 1.25,
       "recommendedEscrowFlop": 9.9,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200
+      "maxDurationSeconds": 2400
     },
     {
       "name": "babcoq-p10-blackwell",
@@ -3149,7 +3149,7 @@
       "minEscrowFlop": 1.24,
       "recommendedEscrowFlop": 9.9,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200
+      "maxDurationSeconds": 2400
     },
     {
       "name": "detailyang-m2",
