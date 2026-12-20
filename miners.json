@@ -4062,6 +4062,42 @@
       "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
+    },
+    {
+      "name": "brasco-a100",
+      "operator": "brasco-byte",
+      "miner": "5HbcKhSiRPnLBATaN9NS8EA5AFRfVGczKnA5h4DK7J5A6NLE",
+      "endpoint": "https://216-81-248-135.sslip.io",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 1,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "brasco-a6000-2",
+      "operator": "brasco-byte",
+      "miner": "5FeCFHXj22vQYHVJDyaC6E2fmTL5oDgqGE9DuUgCihVavCwr",
+      "endpoint": "https://216-81-200-20.sslip.io",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 1,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "brasco-a6000-3",
+      "operator": "brasco-byte",
+      "miner": "5F6wMH28C8vuPJaSm52mphf1gihgmUqyXncdV7fUww1vobwg",
+      "endpoint": "https://209-137-198-110.sslip.io",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 1,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
     }
   ],
   "updated": "2026-12-17T14:54:26.322Z",
