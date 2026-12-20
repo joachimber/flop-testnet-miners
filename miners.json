@@ -3440,14 +3440,14 @@
       "maxDurationSeconds": 1200
     },
     {
-      "name": "PL RTX 3090 (m1b)",
+      "name": "US 2x A100-40GB (m1b)",
       "operator": "mowan233",
       "miner": "5CojWpXzmSWAJUDZbUxy7u3eiBV7PgBoMUKvLNSW7AoAFCCW",
       "endpoint": "https://m1b.35-210-128-109.sslip.io",
-      "model": "qwen/qwen3-4b",
-      "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
-      "minEscrowFlop": 0.5,
-      "recommendedEscrowFlop": 2.5,
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 2.5,
+      "recommendedEscrowFlop": 3.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
@@ -3464,14 +3464,14 @@
       "maxDurationSeconds": 1200
     },
     {
-      "name": "PL RTX 3090 (m3b)",
+      "name": "US 2x A100-40GB (m3b)",
       "operator": "mowan233",
       "miner": "5FqLWT1iAwjm3amvyDYFe3KkrdAuiyQLSwwentdsc2HfSyTZ",
       "endpoint": "https://m3b.35-210-128-109.sslip.io",
-      "model": "qwen/qwen3-4b",
-      "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
-      "minEscrowFlop": 0.5,
-      "recommendedEscrowFlop": 2.5,
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 2.5,
+      "recommendedEscrowFlop": 3.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
