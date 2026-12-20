@@ -4064,6 +4064,18 @@
       "maxDurationSeconds": 1200
     },
     {
+      "name": "miner-5fjrle",
+      "operator": "northline",
+      "miner": "5FjRLeWsA7gaff5ZVHmSvhyQwpWvfqUNudMRdiz2zjMKKK8s",
+      "endpoint": "https://miner1.supadope.app",
+      "model": "qwen/qwen3-32b-fp8",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 3600
+    },
+
+    {
       "name": "miner-5f1whf",
       "operator": "northline",
       "miner": "5F1Whfwi3pPgGjayDzsFrgoJgy2vLi2xokJu6LcbmUWM77s1",
