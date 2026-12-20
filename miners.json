@@ -3992,6 +3992,18 @@
       "maxDurationSeconds": 1200
     },
     {
+      "name": "charlieflop-02",
+      "operator": "CharlieFlop",
+      "miner": "5FHgxGB1JNLg95gtaLoNhrJXngJAdtnr8jHocyVbRgzGgoQx",
+      "endpoint": "https://miner-02.charlieflap.com",
+      "model": "qwen/qwen3-4b",
+      "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
+      "minEscrowFlop": 8.0,
+      "recommendedEscrowFlop": 8.0,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
       "name": "tora-mac1",
       "operator": "tora-fleet",
       "miner": "5EUb5SmkPTzfHx7DDi5Likb4r6M6tDuQuStEuzhjqC2MPvSW",
