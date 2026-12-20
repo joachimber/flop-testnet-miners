@@ -3368,6 +3368,18 @@
       "maxDurationSeconds": 1200
     },
     {
+      "name": "grant-5060ti",
+      "operator": "altevolant123",
+      "miner": "5GYeTNj4kM4XW9pXo3L8Hof6Xz6JDpSsqeMsFGM6F1eHc3eA",
+      "endpoint": "https://d1tj4zdh-8645.jpe1.devtunnels.ms",
+      "model": "qwen/qwen3-1.7b",
+      "modelHash": "0x263622e42364eb7f21c7442027822c67cb37bb424232eff0803a0e9394e7d087",
+      "minEscrowFlop": 0.000000020000000001,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1,
+      "maxDurationSeconds": 1200
+    },
+    {
       "name": "thefmdev-gpu29",
       "operator": "thefmdev",
       "miner": "5E2J9YYi72GTFfrvMv4WCPExy8FiTJ5ah1btV6HPNeSjFBTW",
