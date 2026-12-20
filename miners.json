@@ -4062,6 +4062,18 @@
       "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
+    },
+    {
+      "name": "miner-5f1whf",
+      "operator": "northline",
+      "miner": "5F1Whfwi3pPgGjayDzsFrgoJgy2vLi2xokJu6LcbmUWM77s1",
+      "endpoint": "https://miner.mcthemax.win",
+      "model": "qwen/qwen3-32b-fp8",
+      "modelHash": "0x68ea6d37ba07a5725bd9ec63053ea7b3cca2a224282b816b66fd43e73696bd8e",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 3600
     }
   ],
   "updated": "2026-12-17T14:54:26.322Z",
