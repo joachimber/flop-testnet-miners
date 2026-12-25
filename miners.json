@@ -6031,6 +6031,18 @@
       "maxDurationSeconds": 1200
     },
     {
+      "name": "thefmdev-gpu85",
+      "operator": "thefmdev",
+      "miner": "5EkFKmB8sVSTyPEzZ47QD9GMPo9v1DeBEDggTkqZygsWMQfx",
+      "endpoint": "https://flop-mining-85.thefmdev.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 8.6,
+      "recommendedEscrowFlop": 8.6,
+      "maxTurns": 16,
+      "maxDurationSeconds": 1800
+    },
+    {
       "name": "babcoq-p15-l40s",
       "operator": "villenavesebastien-sys",
       "miner": "5C5kBSjgfGxiZn1Wy5stKZqND1wSknRtMKw5JY4dfFqopYgz",
