@@ -5947,6 +5947,18 @@
       "maxDurationSeconds": 1800
     },
     {
+      "name": "cbnyforger-l40s-5",
+      "operator": "cbnyforger",
+      "miner": "5CwbJDBaMdMyehz6qJ5SbMcL1sxpZ6KchkLc7rm3BTpnDoQw",
+      "endpoint": "https://miner6.flopminer.xyz",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.1,
+      "recommendedEscrowFlop": 0.1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 3500
+    },
+    {
       "name": "pzgrid-pro6000-10",
       "operator": "pzgridnode",
       "miner": "5E1fPcLtyjvt6fpENAfTrhzra851AobAhSwpRxdxuVYrEHPN",
