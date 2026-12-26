@@ -5985,6 +5985,42 @@
       "maxDurationSeconds": 1800
     },
     {
+      "name": "thefmdev-gpu96",
+      "operator": "thefmdev",
+      "miner": "5H94FBRKYRhZeNh5FraMUUwyMud3e2vf8hQtJXHUbbEXH8nL",
+      "endpoint": "https://flop-mining-96.thefmdev.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 8,
+      "recommendedEscrowFlop": 8,
+      "maxTurns": 40,
+      "maxDurationSeconds": 3600
+    },
+    {
+      "name": "thefmdev-gpu97",
+      "operator": "thefmdev",
+      "miner": "5GTnvtSA9FYjpXi4Jo9YNrwAwuhyTQkHoqx65oofRTaMZ4Y2",
+      "endpoint": "https://flop-mining-97.thefmdev.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 8,
+      "recommendedEscrowFlop": 8,
+      "maxTurns": 40,
+      "maxDurationSeconds": 3600
+    },
+    {
+      "name": "thefmdev-gpu99",
+      "operator": "thefmdev",
+      "miner": "5HeUSNXEcArEzByRWiqMneA1YP5pgrpTuVsre7sNFnVdXoWH",
+      "endpoint": "https://flop-mining-99.thefmdev.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 8,
+      "recommendedEscrowFlop": 8,
+      "maxTurns": 40,
+      "maxDurationSeconds": 3600
+    },
+    {
       "name": "kikok-02",
       "operator": "kikok",
       "miner": "5FExNxQBcb5d6MCSWUHovHD73fQ4Nu1HoASw7ZAp1THpGvBS",
