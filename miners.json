@@ -4559,6 +4559,18 @@
       "maxDurationSeconds": 2400
     },
     {
+      "name": "cantsleep-05",
+      "operator": "cantsleep18",
+      "miner": "5DPecWrisPFLT9DNyJdK8UU2iYM3NY8yEn9x8d6pousFvLq6",
+      "endpoint": "https://flop5.cantsleep.trade",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 12,
+      "recommendedEscrowFlop": 13,
+      "maxTurns": 20,
+      "maxDurationSeconds": 2400
+    },
+    {
       "name": "jshan94-a6000",
       "operator": "JSHan94",
       "miner": "5Ci4FcqBDfLSjCZU1LeSYHQ1kWeof7y3ZYVqznnyRePEBBNN",
