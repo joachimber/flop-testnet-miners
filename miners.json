@@ -5943,8 +5943,8 @@
       "endpoint": "https://miner9.flopminer.xyz",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 1.55,
-      "recommendedEscrowFlop": 1.55,
+      "minEscrowFlop": 6,
+      "recommendedEscrowFlop": 6,
       "maxTurns": 1024,
       "maxDurationSeconds": 3500
     },
